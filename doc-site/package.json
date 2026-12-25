@@ -1,10 +1,10 @@
 {
   "dependencies": {
-    "@antora/cli": "^3.1.14",
+    "@antora/cli": "^3.2.3",
     "@antora/lunr-extension": "^1.0.0-alpha.13",
-    "@antora/site-generator": "^3.1.14",
-    "@asciidoctor/core": "^3.0.4",
-    "asciidoctor-kroki": "^0.18.1"
+    "@antora/site-generator": "^3.2.3",
+    "@asciidoctor/core": "^4.4.0",
+    "asciidoctor-kroki": "^2.0.0"
   },
   "packageManager": "yarn@4.0.2",
   "engines": {
