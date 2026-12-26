@@ -28,10 +28,9 @@ jobs:
           NEXT_TELEMETRY_DISABLED: 1
         run: cd web && yarn install && yarn build
       - name: Publish
-        uses: cloudflare/pages-action@1
+        uses: cloudflare/wrangler-action@v4
         with:
           apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
-          projectName: invenhost-web
-          directory: web/out
+          command: pages deploy web/out --project-name=invenhost-web
           gitHubToken: ${{ secrets.GITHUB_TOKEN }}
