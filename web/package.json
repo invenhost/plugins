@@ -19,7 +19,7 @@
     "@types/node": "^26.6.12",
     "@types/react": "^19.3.4",
     "next-sitemap": "^4.2.3",
-    "typescript": "^7.1.2"
+    "typescript": "<7.0"
   },
   "engines": {
     "node": ">=22.0.0"
